@@ -1,0 +1,70 @@
+1. Overview of the APIs Utilized and REST procedures
+
+a) Star Wars API (SWAPI):
+Star Wars API (SWAPI) is a free public REST API, which provides information about the Star Wars universe, including films, characters, planets, and species. The API in this program is called to retrieve a list of all the Star Wars movies. 
+The endpoint is /films that will represent the Star Wars films collection. The HTTP GET method is employed by the program to demand the data on the server. GET is a REST technique which is used to get information without any modifications being made on the server. 
+The API replies with data about the movies in the form of a JSON, which also contains information such as title of the movie, date of release and director. On getting the response, the program takes out only the movie titles, arranges them in alphabetical order and presents them.
+
+REST method used:
+GET
+
+Purpose of GET here:
+To get a list of movies about Star Wars in the server.
+
+
+b) OpenWeather API
+
+OpenWeather API is a web service, though a REST model, which offers real-time weather data of cities worldwide. In this application, it is applied to get the current weather information of Kathmandu. 
+The endpoint is /data/2.5/weather that is given to the current weather data. The query parameters are passed as the name of the city, API key, and temperature unit in the URL. The HTTP GET method is used once again in the program since it only requires to read data in the server.
+The weather condition, humidity, and temperature are the API weather data in the form of a JSON. This data can be then extracted and printed in format that can be read.
+
+REST method used:
+GET
+
+Purpose of GET here:
+To access the weather condition of a particular city.
+
+
+2. Recommended REST API Design of a ToDo App.
+
+A ToDo application handles the tasks related to the addition of to-do items, the viewing of to-do items, updating of the to-do items, and deletion of the to-do items. The following are proposed names of endpoints and REST methods, as per the principles of the RESTful design.
+
+a) Create a New ToDo Item
+Endpoint: /todos
+HTTP Method: POST
+Purpose: Add and save a new to-do task.
+Example action: Add a new activity such as Finish assignment.
+
+b) Get All ToDo Items
+Endpoint: /todos
+HTTP Method: GET
+Instruction: Recalling all to do tasks.
+Sample action: Demonstrate the list of all the tasks.
+
+c) Get a Single ToDo Item
+Endpoint: /todos/{id}
+HTTP Method: GET
+Purpose: Recall a given to-do task by ID.
+Example action: See the information of a single task.
+
+d) Modify an Existing ToDo Item.
+Endpoint: /todos/{id}
+HTTP Method: PUT
+Purpose: Revise the information regarding a to-do task.
+Sample task: You have checked a task.
+
+e) Delete a ToDo Item
+Endpoint: /todos/{id}
+HTTP Method: DELETE
+Purpose: Extraction of a to-do task out of the system.
+Example action: Delete a task or an old task.
+
+f) Login
+Endpoint: /auth/login
+HTTP Method: POST
+Purpose: Authenticates the user and creates a login session or token.
+
+g) Logout
+Endpoint: /auth/logout
+HTTP Method: POST
+Purpose: Ends the user session by invalidating the token.
